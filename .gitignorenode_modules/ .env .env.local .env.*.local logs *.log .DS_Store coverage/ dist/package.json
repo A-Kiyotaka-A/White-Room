@@ -1,0 +1,24 @@
+{
+  "name": "white-room-auth",
+  "version": "1.0.0",
+  "description": "Authentication system for White Room",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "create-user": "node scripts/create-user.js"
+  },
+  "keywords": [
+    "white-room",
+    "authentication",
+    "login"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1"
+  }
+}
